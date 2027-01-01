@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Voice-Quality-Usage-Metrics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Voice-Quality-Usage-Metrics?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Voice-Quality-Usage-Metrics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Voice-Quality-Usage-Metrics?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -55,70 +55,70 @@ The global VoIP and real-time voice quality monitoring market—spanning CPaaS a
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-throughput observability data pipeline for parsing and routing SIP logs, CDRs, and RTCP telemetry streams.
 
-- **[LiveKit Server](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+- **[LiveKit Server](https://github.com/livekit/livekit)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   Open-source WebRTC SFU built in Go that exposes rich Prometheus metrics, webhook events, and participant-level connection quality and audio packet stats.
 
-- **[Pion WebRTC](https://github.com/pion/webrtc)** [![GitHub stars](https://img.shields.io/github/stars/pion/webrtc?style=social&color=white)](https://github.com/pion/webrtc/stargazers)  
+- **[Pion WebRTC](https://github.com/pion/webrtc)** [![GitHub_Stars](https://img.shields.io/github/stars/pion/webrtc?style=social&color=white)](https://github.com/pion/webrtc/stargazers)  
   Pure Go implementation of the WebRTC API featuring interceptors for RTCP Sender/Receiver Reports, TWCC bandwidth estimation, and custom voice telemetry.
 
-- **[Janus WebRTC Server](https://github.com/meetecho/janus-gateway)** [![GitHub stars](https://img.shields.io/github/stars/meetecho/janus-gateway?style=social&color=white)](https://github.com/meetecho/janus-gateway/stargazers)  
+- **[Janus WebRTC Server](https://github.com/meetecho/janus-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/meetecho/janus-gateway?style=social&color=white)](https://github.com/meetecho/janus-gateway/stargazers)  
   Modular open-source WebRTC server featuring Event Handlers that stream real-time RTCP packet loss, jitter, and audio bitrate telemetry to external backends.
 
-- **[mediasoup](https://github.com/versatica/mediasoup)** [![GitHub stars](https://img.shields.io/github/stars/versatica/mediasoup?style=social&color=white)](https://github.com/versatica/mediasoup/stargazers)  
+- **[mediasoup](https://github.com/versatica/mediasoup)** [![GitHub_Stars](https://img.shields.io/github/stars/versatica/mediasoup?style=social&color=white)](https://github.com/versatica/mediasoup/stargazers)  
   Cutting-edge WebRTC SFU library providing fine-grained `getStats()` APIs on both producers and consumers for tracking RTP jitter, RTT, and packet loss.
 
-- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
   Scalable open-source telephony platform providing granular RTCP quality metrics, MOS scores, codec usage stats, and XML/JSON CDR reporting.
 
-- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub_Stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
   Foundational open-source PBX and telephony toolkit supporting RTCP-XR (`res_rtp_asterisk`), detailed CDR/CEL usage logging, and Channel Event Logging.
 
-- **[Jitsi Videobridge & Jicofo](https://github.com/jitsi/jitsi-videobridge)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-videobridge?style=social&color=white)](https://github.com/jitsi/jitsi-videobridge/stargazers)  
+- **[Jitsi Videobridge & Jicofo](https://github.com/jitsi/jitsi-videobridge)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-videobridge?style=social&color=white)](https://github.com/jitsi/jitsi-videobridge/stargazers)  
   Open-source WebRTC media router offering REST/Colibri stats endpoints and InfluxDB/Prometheus exporters for audio/video stream health and usage.
 
-- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
+- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub_Stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
   Scalable open-source SIP server with `siptrace`, `rtcp`, and `dialog` modules for exporting call usage records and real-time voice quality telemetry.
 
-- **[Baresip](https://github.com/baresip/baresip)** [![GitHub stars](https://img.shields.io/github/stars/baresip/baresip?style=social&color=white)](https://github.com/baresip/baresip/stargazers)  
+- **[Baresip](https://github.com/baresip/baresip)** [![GitHub_Stars](https://img.shields.io/github/stars/baresip/baresip?style=social&color=white)](https://github.com/baresip/baresip/stargazers)  
   Modular, command-line SIP user-agent testing tool with detailed per-call RTCP and MOS reporting.
 
-- **[HOMER (SIPCAPTURE)](https://github.com/sipcapture/homer)** [![GitHub stars](https://img.shields.io/github/stars/sipcapture/homer?style=social&color=white)](https://github.com/sipcapture/homer/stargazers)  
+- **[HOMER (SIPCAPTURE)](https://github.com/sipcapture/homer)** [![GitHub_Stars](https://img.shields.io/github/stars/sipcapture/homer?style=social&color=white)](https://github.com/sipcapture/homer/stargazers)  
   Industry-standard open-source SIP and RTC packet capture, monitoring, and troubleshooting platform supporting HEP/EEP encapsulation, MOS scoring, and ladder diagrams.
 
-- **[OpenSIPS](https://github.com/OpenSIPS/opensips)** [![GitHub stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
+- **[OpenSIPS](https://github.com/OpenSIPS/opensips)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
   Enterprise-grade open-source SIP proxy featuring built-in HEPv3 tracing, call rating/accounting, and real-time QoS statistics export.
 
-- **[sngrep](https://github.com/irontec/sngrep)** [![GitHub stars](https://img.shields.io/github/stars/irontec/sngrep?style=social&color=white)](https://github.com/irontec/sngrep/stargazers)  
+- **[sngrep](https://github.com/irontec/sngrep)** [![GitHub_Stars](https://img.shields.io/github/stars/irontec/sngrep?style=social&color=white)](https://github.com/irontec/sngrep/stargazers)  
   Popular terminal-based Ncurses SIP packet capture and call flow viewer supporting real-time RTP/RTCP inspection and PCAP export.
 
-- **[RTPEngine](https://github.com/sipwise/rtpengine)** [![GitHub stars](https://img.shields.io/github/stars/sipwise/rtpengine?style=social&color=white)](https://github.com/sipwise/rtpengine/stargazers)  
+- **[RTPEngine](https://github.com/sipwise/rtpengine)** [![GitHub_Stars](https://img.shields.io/github/stars/sipwise/rtpengine?style=social&color=white)](https://github.com/sipwise/rtpengine/stargazers)  
   High-performance kernel-space media proxy for SIP/WebRTC that exposes detailed per-call RTP/RTCP statistics, MOS calculations, and Prometheus metrics.
 
-- **[sippts](https://github.com/Pepelux/sippts)** [![GitHub stars](https://img.shields.io/github/stars/Pepelux/sippts?style=social&color=white)](https://github.com/Pepelux/sippts/stargazers)  
+- **[sippts](https://github.com/Pepelux/sippts)** [![GitHub_Stars](https://img.shields.io/github/stars/Pepelux/sippts?style=social&color=white)](https://github.com/Pepelux/sippts/stargazers)  
   Suite of open-source utilities for auditing, enumerating, and inspecting SIP infrastructure and RTP media streams.
 
-- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
+- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub_Stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
   Real-time enterprise billing and usage engine designed for telecom operators to process per-minute/per-second voice CDRs, rating, and usage thresholds.
 
-- **[Drachtio](https://github.com/drachtio/drachtio-server)** [![GitHub stars](https://img.shields.io/github/stars/drachtio/drachtio-server?style=social&color=white)](https://github.com/drachtio/drachtio-server/stargazers)  
+- **[Drachtio](https://github.com/drachtio/drachtio-server)** [![GitHub_Stars](https://img.shields.io/github/stars/drachtio/drachtio-server?style=social&color=white)](https://github.com/drachtio/drachtio-server/stargazers)  
   High-performance Node.js-controlled SIP server framework enabling custom real-time call usage tracking, SIP dialog metrics, and HEP integration.
 
-- **[VoIPmonitor Open-Source Sniffer](https://github.com/voipmonitor/sniffer)** [![GitHub stars](https://img.shields.io/github/stars/voipmonitor/sniffer?style=social&color=white)](https://github.com/voipmonitor/sniffer/stargazers)  
+- **[VoIPmonitor Open-Source Sniffer](https://github.com/voipmonitor/sniffer)** [![GitHub_Stars](https://img.shields.io/github/stars/voipmonitor/sniffer?style=social&color=white)](https://github.com/voipmonitor/sniffer/stargazers)  
   Open-source C++ network packet sniffer for SIP, RTP, and RTCP protocols that calculates MOS scores and writes CDRs and quality metrics to MySQL.
 
-- **[heplify](https://github.com/sipcapture/heplify)** [![GitHub stars](https://img.shields.io/github/stars/sipcapture/heplify?style=social&color=white)](https://github.com/sipcapture/heplify/stargazers)  
+- **[heplify](https://github.com/sipcapture/heplify)** [![GitHub_Stars](https://img.shields.io/github/stars/sipcapture/heplify?style=social&color=white)](https://github.com/sipcapture/heplify/stargazers)  
   Zero-config open-source SIP/RTCP packet capture agent that extracts call quality metrics (jitter, packet loss, MOS) from network interfaces and streams them via HEP.
 
-- **[heplify-server](https://github.com/sipcapture/heplify-server)** [![GitHub stars](https://img.shields.io/github/stars/sipcapture/heplify-server?style=social&color=white)](https://github.com/sipcapture/heplify-server/stargazers)  
+- **[heplify-server](https://github.com/sipcapture/heplify-server)** [![GitHub_Stars](https://img.shields.io/github/stars/sipcapture/heplify-server?style=social&color=white)](https://github.com/sipcapture/heplify-server/stargazers)  
   Lightweight, high-performance HEP capture server written in Go that ingests SIP, RTCP, and voice quality metrics into InfluxDB, Prometheus, and Loki.
 
-- **[peermetrics](https://github.com/peermetrics/peermetrics)** [![GitHub stars](https://img.shields.io/github/stars/peermetrics/peermetrics?style=social&color=white)](https://github.com/peermetrics/peermetrics/stargazers)  
+- **[peermetrics](https://github.com/peermetrics/peermetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/peermetrics/peermetrics?style=social&color=white)](https://github.com/peermetrics/peermetrics/stargazers)  
   Open-source WebRTC analytics and monitoring SDK/backend for collecting real-time call quality metrics, MOS estimates, and connection events.
 
-- **[rtcstats](https://github.com/rtcstats/rtcstats)** [![GitHub stars](https://img.shields.io/github/stars/rtcstats/rtcstats?style=social&color=white)](https://github.com/rtcstats/rtcstats/stargazers)  
+- **[rtcstats](https://github.com/rtcstats/rtcstats)** [![GitHub_Stars](https://img.shields.io/github/stars/rtcstats/rtcstats?style=social&color=white)](https://github.com/rtcstats/rtcstats/stargazers)  
   Open-source WebRTC `getStats()` collector and visualization suite that captures client-side peer connection metrics, audio levels, and jitter buffer delays.
 
 > 🔧 **Frameworks for building custom systems**: Combine **HOMER + heplify-server**, **RTPEngine**, and **Prometheus + Grafana** (or **rtcstats** for WebRTC) to build a complete, carrier-grade open-source voice quality and per-minute usage observability stack.
